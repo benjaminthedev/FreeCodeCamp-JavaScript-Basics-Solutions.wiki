@@ -19,7 +19,31 @@ Remember to use Read-Search-Ask if you get stuck. Write your own code.
 
 ***
 
-Image
+`function mutation(arr) {`
+
+  `var target = arr[0].toLowerCase();`
+
+  `var letters = arr[1].toLowerCase();`
+  
+  `for(var i = 0; i < letters.length; i++){`
+
+    `if (target.indexOf(letters[i]) < 0){`
+
+      `return false;`
+
+    `}`
+
+  `}`
+
+  `return true;`
+
+}`
+
+
+`mutation(["hello", "hey"]);`
+
+
+
 
     
 
